@@ -1,0 +1,110 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.winBox{
+    height: 80vh;
+}
+
+.disapear {
+    display: none;
+}
+
+.TTT {
+    text-align: center;
+    justify-content: center;
+    margin-top: 3vmin;
+    margin-bottom: 2vmin;
+}
+
+.winBox h1 {
+    text-align: center;
+    justify-content: center;
+    margin-top: 3vmin;
+    margin-bottom: 2vmin;
+    color: goldenrod;
+}
+
+#newGameBtn {
+    margin-top: 0px;
+    margin-bottom: 5px;
+    background-color: black;    
+    color: white;
+    font-weight: 700;
+    width: 100px;
+    height: 30px;
+    border-radius: 20px;
+    border: none;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif ;
+    font-size: 15px;
+}
+
+#resetBtn {
+    margin-top: 0px;
+    margin-bottom: 5px;
+    background-color: black;    
+    color: white;
+    font-weight: 700;
+    width: 100px;
+    height: 30px;
+    border-radius: 20px;
+    border: none;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif ;
+    font-size: 15px;
+}
+
+body {
+    background-color: aquamarine;
+}
+
+#container {
+    width: 50vw;
+    height: 70vh;
+    margin-left: 14em;
+    margin-top: 1vmin;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
+#game {
+    width: 60%;
+    height: 70%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    padding-top: 8px;
+    padding-bottom: 8px;
+}
+
+.box {
+    background-color: rgb(240, 223, 201);
+    font-size: 40px;
+    margin: 0;
+    padding: 0;
+    width: 27%;
+    height: 27%;
+    border-radius: 10%;
+    border: none;
+    box-shadow: 3px 3px 3px rgb(46, 44, 44);
+}
+
+.color{
+    color: rgba(17, 17, 206, 0.815);
+}
